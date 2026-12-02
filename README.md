@@ -1,4 +1,4 @@
 # Proyecto de aplicación
 Nombre: MiApp
-Versión: 1.0
+Versión: 1.1
 Estado: En desarrollo
